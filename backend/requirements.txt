@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+
+# Existing dependencies from main project
+litellm
+speechmatics-python==4.0.0
+pypdf
+edge-tts
+pygame
+noisereduce
+sounddevice
+scipy
+
